@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kier Portfolio</title>
+  <meta name="description" content="Portfolio of Kier, Web Developer specializing in HTML, CSS, and JavaScript projects solving real-world problems.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <img src="img/josepk.JPG" alt="Kier profile" class="profile-pic">
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <h2>Hello, I’m Kier</h2>
+    <p>Web Developer solving real-world problems with HTML, CSS, and JavaScript.</p>
+    <a href="#projects" class="cta">View My Work</a>
+    <button id="darkToggle">🌙 Toggle Dark Mode</button>
+  </section>
+
+  <!-- Filters -->
+  <div id="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="web">Web Apps</button>
+    <button data-filter="tools">Tools</button>
+  </div>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="project-card" data-project="1" data-category="web">
+      <img src="img/project1-thumbnail.svg" alt="Community Help Board Screenshot" loading="lazy">
+      <h3>Community Help Board</h3>
+    </div>
+    <div class="project-card" data-project="2" data-category="tools">
+      <img src="img/project2-thumbnail.svg" alt="Finance Tracker Screenshot" loading="lazy">
+      <h3>Finance Tracker</h3>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-list">
+      <div class="skill">
+        <h3>HTML5</h3>
+        <div class="progress"><div class="bar" style="width:90%"></div></div>
+      </div>
+      <div class="skill">
+        <h3>CSS3</h3>
+        <div class="progress"><div class="bar" style="width:85%"></div></div>
+      </div>
+      <div class="skill">
+        <h3>JavaScript</h3>
+        <div class="progress"><div class="bar" style="width:75%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" required>
+      <label for="email">Email:</label>
+      <input type="email" id="email" required>
+      <label for="message">Message:</label>
+      <textarea id="message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Kier | Built with ?? using HTML, CSS, JS</p>
+  </footer>
+
+  <!-- Modal -->
+  <div id="projectModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <img id="modalImage" src="" alt="">
+      <p id="modalDescription"></p>
+      <a id="modalDemo" href="#" target="_blank">Live Demo</a>
+      <a id="modalCode" href="#" target="_blank">View Code</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

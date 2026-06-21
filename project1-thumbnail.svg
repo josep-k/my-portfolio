@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title1 desc1">
+  <title id="title1">Community Help Board placeholder image</title>
+  <desc id="desc1">Blue placeholder image for project 1 with text Community Help Board</desc>
+  <rect width="800" height="500" fill="#0077cc" />
+  <rect x="40" y="40" width="720" height="420" fill="#ffffff" rx="24" ry="24" />
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" fill="#0077cc">Community Help Board</text>
+</svg>
